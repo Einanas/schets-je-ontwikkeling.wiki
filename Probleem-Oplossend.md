@@ -2,4 +2,5 @@
 
 Het eerste schets heb ik zo gemaakt omdat het het verleden reflecteert. Het begin was en het blijft soms nog lastig.
 
-![IMG_20231101_101721MP](https://github.com/Einanas/schets-je-ontwikkeling/assets/144671961/ac1a4b3b-edb8-4c5c-a688-a004bd66ee67)
+
+![IMG_20231101_102535MP](https://github.com/Einanas/schets-je-ontwikkeling/assets/144671961/934ece2f-c48e-47e0-8c1e-8cac5575cb1d)
